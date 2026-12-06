@@ -1,0 +1,1 @@
+<nav class="indice-letras" aria-label="Índice alfabético">{% assign grupos = site.fichas | group_by: "grupo" | sort: "name" %}{% for g in grupos %}{% if g.name.size == 1 %}<a href="{{ g.name | append: '.html' | relative_url }}">{{ g.name }}</a> {% endif %}{% endfor %}</nav>

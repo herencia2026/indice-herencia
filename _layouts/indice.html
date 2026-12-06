@@ -1,0 +1,6 @@
+---
+layout: default
+---
+{% assign fichas = site.fichas | where: 'grupo', page.grupo | sort: 'orden' %}
+<div class="toc"><p>Entradas ({{ fichas.size }})</p><dl>{% for f in fichas %}<dt><a href="#{{ f.ancla | escape }}">{{ f.title | escape }}</a></dt>{% endfor %}</dl></div>
+{% for f in fichas %}<section class="section" id="{{ f.ancla | escape }}"><h2>{{ f.title | escape }}</h2>{{ f.content | markdownify }}</section>{% endfor %}
