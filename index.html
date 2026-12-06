@@ -1,0 +1,5 @@
+---
+layout: default
+title: Enciclopedia de la Herencia Cultural Cubana
+---
+<h2>Índice A–Z</h2><p>Seleccione una letra para explorar las entradas de la enciclopedia.</p><p>{{ site.fichas.size }} fichas en el catálogo.</p><ul>{% assign grupos = site.fichas | group_by: 'grupo' | sort: 'name' %}{% for g in grupos %}{% if g.name.size == 1 %}<li><a href="{{ g.name | append: '.html' | relative_url }}">{{ g.name }}</a> — {{ g.size }} entradas</li>{% endif %}{% endfor %}</ul><p><a href="R.html#revista-herencia">Índice de revistas de Herencia</a></p><p><a href="indice-titulos.html">Índice de títulos</a></p>
