@@ -1,5 +1,17 @@
 ---
 layout: default
-title: Enciclopedia de la Herencia Cultural Cubana
+title: Índice de la Herencia Cultural Cubana
 ---
-<h2>Índice A–Z</h2><p>Seleccione una letra para explorar las entradas de la enciclopedia.</p><p>{{ site.fichas.size }} fichas en el catálogo.</p><ul>{% assign grupos = site.fichas | group_by: 'grupo' | sort: 'name' %}{% for g in grupos %}{% if g.name.size == 1 %}<li><a href="{{ g.name | append: '.html' | relative_url }}">{{ g.name }}</a> — {{ g.size }} entradas</li>{% endif %}{% endfor %}</ul><p><a href="R.html#revista-herencia">Índice de revistas de Herencia</a></p><p><a href="indice-titulos.html">Índice de títulos</a></p>
+{% assign grupos = site.fichas | group_by: 'grupo' | sort: 'name' %}
+<h2>Índice bibliográfico A–Z</h2>
+<p>Consulte las fichas por letra o busque por autor, título, año, revista y contenido.</p>
+<label for="catalog-query">Buscar en el índice</label>
+<input id="catalog-query" type="search" placeholder="Autor, título, año o revista" autocomplete="off">
+<p id="catalog-count" role="status">{{ site.fichas.size }} fichas</p>
+<nav class="catalog-letters" aria-label="Letras del índice">{% for g in grupos %}{% if g.name.size == 1 %}<a href="#letra-{{ g.name }}">{{ g.name }}</a>{% endif %}{% endfor %}</nav>
+{% for g in grupos %}
+<section class="catalog-group" id="letra-{{ g.name | escape }}"><h2>{% if g.name.size == 1 %}{{ g.name }}{% else %}Índice de títulos{% endif %}</h2>
+<div class="catalog-grid">{% assign fichas = g.items | sort_natural: 'title' %}{% for f in fichas %}
+<article class="catalog-item" data-search="{{ f.title | append: ' ' | append: f.content | strip_html | normalize_whitespace | escape }}"><a href="{{ f.grupo | append: '.html' | relative_url }}#{{ f.ancla | escape }}">{{ f.title | default: 'Sin título' | escape }}</a>{% assign resumen = f.content | markdownify | strip_html | normalize_whitespace | strip %}{% if resumen != '' %}<p>{{ resumen | truncate: 180 | escape }}</p>{% endif %}</article>
+{% endfor %}</div></section>{% endfor %}
+<script src="{{ '/catalogo.js' | relative_url }}" defer></script>

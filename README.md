@@ -1,0 +1,4 @@
+# Herencia — Jekyll
+Cada ficha está en `_fichas/`. Edite su título y contenido Markdown. `grupo` identifica la página alfabética o `indice-titulos`; `ancla` conserva el enlace original; `orden` conserva el orden. El índice principal, las tablas de contenido y buscador.json se generan al compilar. Para una nueva letra cree una página como A.md cambiando grupo y permalink. Los índices de revistas y títulos conservan sus registros originales por separado. Sustituya los HTML antiguos de letras e indice-titulos por sus MD; no mantenga ambos. Configure GitHub Pages para publicar desde la raíz de la rama.
+
+La portada lista todas las fichas agrupadas por índice original y ordenadas por título dentro de cada grupo. La búsqueda local filtra título y contenido sin depender de un JSON externo. Las fichas mantienen sus enlaces históricos por letra y ancla. Los datos de autor, fecha y revista solo son buscables cuando figuran en la ficha original.

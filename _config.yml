@@ -1,0 +1,7 @@
+title: Enciclopedia de la Herencia Cultural Cubana
+lang: es
+markdown: kramdown
+collections:
+  fichas:
+    output: false
+exclude: [README.md]

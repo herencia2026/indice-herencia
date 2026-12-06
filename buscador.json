@@ -1,0 +1,4 @@
+---
+layout: null
+---
+[{% for f in site.fichas %}{"title":{{ f.title | jsonify }},"text":{{ f.content | markdownify | strip_html | normalize_whitespace | jsonify }},"url":{{ f.grupo | append: '.html#' | append: f.ancla | jsonify }}}{% unless forloop.last %},{% endunless %}{% endfor %}]
