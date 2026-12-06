@@ -1,0 +1,9 @@
+---
+title: Volumen 12, Número 2, 2006
+grupo: indice-titulos
+ancla: volumen-18-volumen-12-numero-2-2006
+orden: 18
+---
+
+* Mensaje del Presidente / From the President
+* Carta a Esperanza: Vislumbrando el país posible / A letter to Esperanza: A glimpse to the sustainable country La gesta por el país posible: Los ferrocarriles y el desenvolvimiento de la sociedad cubana 1915-1965 / A synthesis of Cuba’s railroad history: 1915-1965 Reflexiones sobre la reconstrucción de Cuba en el siglo XXI / Reflections on building the Cuba of the XXI century La Habana y sus paisajes: Una ciudad hacia el futuro: Un enfoque sostenible de diseño urbano / Havana and its landscapes: A city into the future: A sustainable approach to urban design La convención sobre el patrimonio mundial de la humanidad y la participación de Cuba / The World Heritage Convention and Cuba’s participation El turismo cultural: La empresa privada en función de preservación / Cultural tourism: Private enterprise and its mission to preserve Infraestructura de Cuba: Presente y futuro / Cuba’s infrastructure: Present and future El problema de la vivienda en Cuba objeto de reclamaciones: Una solución dinámica / A dynamic solution to prior claims in order to solve Cuba’s residential housing problems La herencia de los cubanos / The inheritance of Cubans El futuro de la vivienda en Cuba / The future of residential housing in Cuba Una visión del transporte en la tercera república (Primera parte) / A view of transport in the third republic (Part 1) Etanol: Combustible para impulsar el desarrollo económico de Cuba / Ethanol: A fuel for Cuba’s engine of economic growth La legión del regreso / The returning legion Ellos y nosotros / They and we El error que cambió la historia del mundo / The mistake that changed world history ¿Sabía usted? / Did you know? – La fauna de Cuba / Cuban fauna

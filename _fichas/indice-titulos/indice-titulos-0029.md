@@ -1,0 +1,9 @@
+---
+title: Volumen 17, Número 3, 2011
+grupo: indice-titulos
+ancla: volumen-29-volumen-17-numero-3-2011
+orden: 29
+---
+
+* Palabras del Presidente / From the President
+* Concurso para el monumento del Mayor General Máximo Gómez / Contest of the monument to Major General Máximo Gómez Discurso de Su Excelencia el Sr. Roberto Despade! Enviado Extraordinario y Ministro Plenipotenciario de la República Dominicana en Cuba (1935) / Speech of His Excellency Mr. Roberto Despade!, Special Envoy and Plenipotentiary Minister of the Dominican Republic in Cuba (1935) Máximo Gómez, el último Libertador de América / Máximo Gómez, the last Liberator of America Máximo Gómez Resumen del Discurso en honor a la memoria del General Máximo Gómez / Summary of the Speech in memory of General Máximo Gómez La vida íntima del generalísimo durante la campaña de 1895 / The private life of the generalissimo during the 1895 campaign Anécdota de Máximo Gómez: ‘¡Largo de Aquí!’ / Anecdote of Máximo Gómez: ‘Get out of here!’ Los mambises, contemporáneos militares y precursores / The mambises, contemporary military members and forerunners Momentos estelares en la vida de Máximo Gómez / Stellar moments in the life of Máximo Gómez Gómez y Martí en Montecristi / Gómez and Martí in Montecristi Carta a María Garbés, viuda del General Francisco Miniet / Letter to María Garbés, widow of General Francisco Miniet Carta al General Don Rannon Blanco, General en Jefe del Ejército Español en Cuba / Letter to General Don Rannon Blanco, General in chief of the Spanish Army in Cuba Máximo Gómez Ronald Reagan, su legado de libertad (síntesis) / Ronald Reagan, his legacy of freedom (summary) History and Education / Historia y Educación La Fundación Cintas / The Cintas Foundation Arte / Art Dr. Blas Moreno Espina / Dr. Blas Moreno Espina Palmas Reales Eventos / Events
