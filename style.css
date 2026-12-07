@@ -224,3 +224,12 @@ nav.indice-letras {display:flex;flex-wrap:wrap;gap:12px;margin:24px 0} section.s
 .catalog-letters{display:flex;flex-wrap:wrap;gap:8px;margin:20px 0 30px}.catalog-letters a{background:var(--accent-soft);color:var(--accent);padding:5px 12px;border-radius:4px;font-weight:bold}
 .catalog-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 28px}.catalog-item{padding:12px 0;border-bottom:1px solid var(--line);overflow-wrap:anywhere}.catalog-item a{font-weight:600;color:var(--accent)}.catalog-item p{font-size:.85em;color:var(--muted);margin:4px 0}.catalog-group{scroll-margin-top:20px}.catalog-group h2{color:var(--accent)}[hidden]{display:none!important}
 @media(max-width:650px){.catalog-grid{grid-template-columns:1fr}.article{padding:22px 16px}body{padding:10px;font-size:18px}}
+
+/* Identidad institucional */
+:root{--institutional-blue:#3c7bdc;--page:#fff;--paper:#fff;--ink:#171717;--accent:#17365a}
+body{padding:0;background:#fff;min-height:100vh;display:flex;flex-direction:column}
+.article{width:100%;max-width:1180px;margin:0 auto;flex:1;border:0;border-radius:0;box-shadow:none;background:#fff}
+.institutional-header,.institutional-footer{background:var(--institutional-blue);color:#101820;width:100%}
+.institutional-inner{max-width:1180px;margin:auto;padding:20px 32px;display:flex;align-items:center;justify-content:space-between;gap:24px;flex-wrap:wrap}
+.institutional-inner a{color:inherit;text-decoration:none;font-weight:600}.institutional-inner a:hover{text-decoration:underline}.institutional-brand small{display:block;font-size:.8em;font-weight:400}.institutional-footer{margin-top:32px}.institutional-footer .institutional-inner{font-size:16px;line-height:1.7;padding-block:32px}
+@media(max-width:650px){.institutional-inner{padding:16px 22px}.article{padding:22px 16px}}
