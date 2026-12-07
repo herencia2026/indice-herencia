@@ -12,6 +12,7 @@ title: Índice de la Herencia Cultural Cubana
 {% for g in grupos %}{% if g.name.size == 1 %}<a href="{{ g.name | append: '.html' | relative_url }}">{{ g.name | escape }}</a>{% endif %}{% endfor %}
 </nav>
 <nav class="catalog-letters" aria-label="Índices especializados">
+<a href="{{ '/indice-autores.html' | relative_url }}">Índice de autores</a>
 <a href="{{ '/indice-titulos.html' | relative_url }}">Índice de títulos</a>
 <a href="{{ '/indice-materias.html' | relative_url }}">Índice de temas y materias</a>
 </nav>
